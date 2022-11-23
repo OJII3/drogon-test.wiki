@@ -1,4 +1,4 @@
-# １　静的なHTMLファイルを表示
+# １　Static HTML
 
 はじめに、`main.cc` の `drogon::app().addListener("0.0.0.0",80);` を `drogon::app().addListener("0.0.0.0",3000);` に変更。
 
