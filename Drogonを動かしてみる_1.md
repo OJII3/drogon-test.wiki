@@ -127,7 +127,7 @@ callback(res);
 これで、`localhost:3000/demo/user/token?userId=hoge&password=foo`にアクセスすると、
 ブラウザに`userId: hoge, password: foo`と表示されるようになりました。（とんだクソサイトｗ）
 
-#　４　WebSocket Controller
+# ４　WebSocket Controller
 
 うーんWikiの通りに書いてみたけども...
 
