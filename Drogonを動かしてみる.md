@@ -1,4 +1,4 @@
-# その１　静的なHTMLファイルを表示
+# １　静的なHTMLファイルを表示
 
 はじめに、`main.cc` の `drogon::app().addListener("0.0.0.0",80);` を `drogon::app().addListener("0.0.0.0",3000);` に変更。
 
@@ -12,8 +12,7 @@
 
 それ以外のパスだと404ページが返される。成功。
 
-# その２　サーバー側からレンダリング　①simple simple controller
-
+# ２　サーバー側からレンダリング①
 コントローラーなるものを作成。自分で作ってもいいが、テンプレートを作ってくれるコマンドがある。
 
 ```shell
@@ -70,7 +69,7 @@ TestCtrl::asyncHandleHttpRequest(const HttpRequestPtr &req, std::function<void(c
 
 これで、ビルド（`make`）して実行します。`localhost:3000/test`にアクセスると、`Hello World`が無機質に表示されているのが確認できます。
 
-# その３　サーバー側からレンダリング　②http controller
+# ３　Http Controller
 
 `/controller`以下に`User.h`, `User.cpp`を作成します。`drogon_ctl`で作成してくれるコマンドもありますが、IDEの関係上、手動で作成しました。
 
@@ -128,7 +127,7 @@ callback(res);
 これで、`localhost:3000/demo/user/token?userId=hoge&password=foo`にアクセスすると、
 ブラウザに`userId: hoge, password: foo`と表示されるようになりました。（とんだクソサイトｗ）
 
-#　その４　サーバー側からレンダリング　③WebSocket
+#　４　WebSocket Controller
 
 うーんWikiの通りに書いてみたけども...
 
